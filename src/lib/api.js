@@ -20,7 +20,26 @@ export function downloadCsv(filename, rows) {
 
 
 export async function adminAction(action, user_id) {
-  const { data, error } = await supabase.functions.invoke('admin-user-actions', { body: { action, user_id } })
-  if (error || data?.error) throw new Error(data?.error || 'Action failed')
+  const { data, error } = await supabase.functions.invoke(
+    'admin-user-actions',
+    { body: { action, user_id } }
+  )
+
+  if (error) {
+    let message = error.message || 'Unknown error'
+
+    try {
+      const response = error.context
+      if (response?.clone) {
+        const details = await response.clone().json()
+        message = details.error || details.message || message
+      }
+    } catch {}
+
+    throw new Error(`Admin action failed: ${message}`)
+  }
+
+  if (data?.error) throw new Error(data.error)
+
   return data
 }
