@@ -18,4 +18,4 @@ jobs:
       - uses: supabase/setup-cli@v1
       - run: supabase db start
       - run: supabase db reset              # applies migrations 0001-0010
-      - run: supabase db query -f supabase/tests/001_security_and_exam_flow.sql
+      - run: supabase test db supabase/tests/001_security_and_exam_flow.sql
