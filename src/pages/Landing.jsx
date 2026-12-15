@@ -10,6 +10,8 @@ const bodies = [
 
 export default function Landing() {
   const { session, profile } = useAuth()
+  const copyrightYear = Math.max(2027, new Date().getFullYear())
+
   return (
     <div>
       <header className="bg-navy">
@@ -44,7 +46,7 @@ export default function Landing() {
         ))}
       </section>
       <footer className="border-t bg-white py-6 text-center text-xs text-slate-500">
-        Practice scores are simulated and are not official JAMB, WAEC or NECO results.
+        Copyright © {copyrightYear} Soft Exams. All rights reserved.
       </footer>
     </div>
   )
