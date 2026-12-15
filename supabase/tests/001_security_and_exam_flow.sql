@@ -138,7 +138,8 @@ do $$ declare a examination_attempts; a2 examination_attempts; qs jsonb; res res
   perform tests.assert((select count(*) from student_answers where attempt_id = a.id) = 3, 'autosave stored three answers');
   perform save_answers(a.id, jsonb_build_array(jsonb_build_object('q', tests.id('q2'), 'label', 'C')));
   perform tests.assert((select selected_label from student_answers where attempt_id = a.id and question_id = tests.id('q2')) = 'C', 'saving again overwrites instead of duplicating');
-  perform save_answers(a.id, jsonb_build_array(jsonb_build_object('q', gen_random_uuid(), 'label', 'A')));
+ perform tests.assert(tests.fails($q$ select save_answers(tests.id('att1'), jsonb_build_array(jsonb_build_object('q', gen_random_uuid(), 'label', 'A'))) $q$), 'answers for questions outside the attempt are rejected');
+perform tests.assert((select count(*) from student_answers where attempt_id = a.id) = 3, 'invalid answers do not alter saved answers');
   perform tests.assert((select count(*) from student_answers where attempt_id = a.id) = 3, 'answers for questions outside the attempt are ignored');
 
   res := submit_attempt(a.id);
