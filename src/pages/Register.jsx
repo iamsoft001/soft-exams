@@ -1,4 +1,3 @@
-
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import AuthLayout from './AuthLayout'
@@ -18,6 +17,8 @@ export default function Register() {
   const [msg, setMsg] = useState(null)
   const [username, setUsername] = useState('')
   const [busy, setBusy] = useState(false)
+  const [showPassword, setShowPassword] = useState(false)
+  const [showConfirm, setShowConfirm] = useState(false)
 
   const set = (k) => (e) =>
     setF({ ...f, [k]: e.target.value })
@@ -78,6 +79,8 @@ export default function Register() {
         password: '',
         confirm: ''
       })
+      setShowPassword(false)
+      setShowConfirm(false)
 
     } catch (error) {
       setMsg({
@@ -133,27 +136,49 @@ export default function Register() {
 
         <div>
           <label className="label">Password</label>
-          <input
-            className="input"
-            type="password"
-            required
-            minLength={8}
-            value={f.password}
-            onChange={set('password')}
-            autoComplete="new-password"
-          />
+          <div className="relative">
+            <input
+              className="input pr-20"
+              type={showPassword ? 'text' : 'password'}
+              required
+              minLength={8}
+              value={f.password}
+              onChange={set('password')}
+              autoComplete="new-password"
+            />
+            <button
+              type="button"
+              onClick={() => setShowPassword(value => !value)}
+              aria-label={showPassword ? 'Hide password' : 'Show password'}
+              aria-pressed={showPassword}
+              className="absolute inset-y-0 right-3 text-sm font-medium text-royal hover:underline"
+            >
+              {showPassword ? 'Hide' : 'Show'}
+            </button>
+          </div>
         </div>
 
         <div>
           <label className="label">Confirm password</label>
-          <input
-            className="input"
-            type="password"
-            required
-            value={f.confirm}
-            onChange={set('confirm')}
-            autoComplete="new-password"
-          />
+          <div className="relative">
+            <input
+              className="input pr-20"
+              type={showConfirm ? 'text' : 'password'}
+              required
+              value={f.confirm}
+              onChange={set('confirm')}
+              autoComplete="new-password"
+            />
+            <button
+              type="button"
+              onClick={() => setShowConfirm(value => !value)}
+              aria-label={showConfirm ? 'Hide confirm password' : 'Show confirm password'}
+              aria-pressed={showConfirm}
+              className="absolute inset-y-0 right-3 text-sm font-medium text-royal hover:underline"
+            >
+              {showConfirm ? 'Hide' : 'Show'}
+            </button>
+          </div>
         </div>
 
         {msg && (
