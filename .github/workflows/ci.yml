@@ -1,0 +1,21 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm install
+      - run: npm test                        # unit tests (CSV parsing, login mapping)
+      - run: python3 tests/test_question_packs.py   # question pack integrity
+      - run: npm run build                   # fails on any import or syntax error
+  database:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: supabase/setup-cli@v1
+      - run: supabase db start
+      - run: supabase db reset              # applies migrations 0001-0010
+      - run: supabase db query -f supabase/tests/001_security_and_exam_flow.sql

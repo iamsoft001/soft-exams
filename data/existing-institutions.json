@@ -1,0 +1,326 @@
+[
+  {
+    "institutions": [
+      {
+        "id": "2c58c1ec-275b-4093-b993-7ed782020a2e",
+        "name": "ABDU GUSAU POLYTECHNIC, TALATA-MAFARA, ZAMFARA STATE",
+        "institution_type": "polytechnic",
+        "ownership": null,
+        "state": "Zamfara",
+        "jamb_code": null
+      },
+      {
+        "id": "4a0ee859-ffb5-4379-8fec-67e99db1df81",
+        "name": "ABIA STATE COLLEGE OF HEALTH SCIENCES AND MANAGEMENT TECHNOLOGY, ABA, ABIA STATE",
+        "institution_type": "monotechnic",
+        "ownership": null,
+        "state": "Abia",
+        "jamb_code": null
+      },
+      {
+        "id": "d33063b1-f906-4ed7-a35b-a6a7d13d11d8",
+        "name": "ABIA STATE POLYTECHNIC, ABA, ABIA STATE",
+        "institution_type": "polytechnic",
+        "ownership": null,
+        "state": "Abia",
+        "jamb_code": null
+      },
+      {
+        "id": "64092ed4-523d-4cfd-8850-b1beb58936c6",
+        "name": "ABIA STATE UNIVERSITY, UTURU, ABIA STATE",
+        "institution_type": "university",
+        "ownership": null,
+        "state": "Abia",
+        "jamb_code": null
+      },
+      {
+        "id": "71c816c2-4366-42b9-805b-0b4642d1ec0b",
+        "name": "ABRAHAM ADESANYA POLYTECHNIC, IJEBU-IGBO, OGUN STATE",
+        "institution_type": "polytechnic",
+        "ownership": null,
+        "state": "Ogun",
+        "jamb_code": null
+      },
+      {
+        "id": "e8733340-7197-4358-9279-5cca5dc5645b",
+        "name": "ACHIEVERS UNIVERSITY, OWO, ONDO STATE",
+        "institution_type": "university",
+        "ownership": null,
+        "state": "Ondo",
+        "jamb_code": null
+      },
+      {
+        "id": "7ab025b2-6009-4fc8-9830-801a4a970845",
+        "name": "ADAMAWA STATE UNIVERSITY, MUBI, ADAMAWA STATE",
+        "institution_type": "university",
+        "ownership": null,
+        "state": "Adamawa",
+        "jamb_code": null
+      },
+      {
+        "id": "be77b447-4ae9-4e98-926d-0326413b57e8",
+        "name": "ADECOM COLLEGE OF BUSINESS AND MANAGEMENT STUDIES, IBADAN, OYO STATE",
+        "institution_type": "monotechnic",
+        "ownership": null,
+        "state": "Oyo",
+        "jamb_code": null
+      },
+      {
+        "id": "6561be09-6dcf-4c82-b9de-60d1b16f63af",
+        "name": "ADEKUNLE AJASIN UNIVERSITY, AKUNGBA-AKOKO, ONDO STATE",
+        "institution_type": "university",
+        "ownership": null,
+        "state": "Ondo",
+        "jamb_code": null
+      },
+      {
+        "id": "b2de85f3-718f-4ebc-a9dc-1a7f9d5b3a28",
+        "name": "ADESHINA COLLEGE OF EDUCATION, SHARE, KWARA STATE",
+        "institution_type": "college_of_education",
+        "ownership": null,
+        "state": "Kwara",
+        "jamb_code": null
+      },
+      {
+        "id": "8116e131-1f6b-4a05-8e17-49a4b12d35d2",
+        "name": "ADEYEMI COLLEGE OF EDUCATION, ONDO STATE. (AFFL TO OAU, ILE-IFE)",
+        "institution_type": "college_of_education",
+        "ownership": null,
+        "state": "Ondo",
+        "jamb_code": null
+      },
+      {
+        "id": "27d1af51-ff40-417e-ae14-f567442404c1",
+        "name": "ADEYEMI COLLEGE OF EDUCATION, ONDO, ONDO STATE",
+        "institution_type": "college_of_education",
+        "ownership": null,
+        "state": "Ondo",
+        "jamb_code": null
+      },
+      {
+        "id": "5b7ebb94-07f5-49af-bab4-5700a8680c03",
+        "name": "ADMIRALTY UNIVERSITY OF NIGERIA, IBUSA, DELTA STATE",
+        "institution_type": "university",
+        "ownership": null,
+        "state": "Delta",
+        "jamb_code": null
+      },
+      {
+        "id": "9a25a405-32a4-4e23-8bcb-92d9bb63c8db",
+        "name": "AFE BABALOLA UNIVERSITY, ADO-EKITI, EKITI STATE",
+        "institution_type": "university",
+        "ownership": null,
+        "state": "Ekiti",
+        "jamb_code": null
+      },
+      {
+        "id": "97651518-747a-415e-8c75-264455311578",
+        "name": "AGZ COLLEGE OF EDUCATION, BAJOGA, GOMBE STATE",
+        "institution_type": "college_of_education",
+        "ownership": null,
+        "state": "Gombe",
+        "jamb_code": null
+      },
+      {
+        "id": "e78c4d46-7ee5-4b88-b108-c515594993bd",
+        "name": "AHMADU BELLO UNIVERSITY OPEN & DISTANCE LEARNING PROGRAMME, ZARIA, KADUNA STATE",
+        "institution_type": "university",
+        "ownership": null,
+        "state": "Kaduna",
+        "jamb_code": null
+      },
+      {
+        "id": "c12799c0-129c-4610-bdc7-7afa8fc83075",
+        "name": "AHMADU BELLO UNIVERSITY TEACHING HOSPITAL, ZARIA, KADUNA STATE",
+        "institution_type": "other",
+        "ownership": null,
+        "state": "Kaduna",
+        "jamb_code": null
+      },
+      {
+        "id": "ebf36115-91a1-4e83-aff0-be3a73c8e5be",
+        "name": "AHMADU BELLO UNIVERSITY, ZARIA, KADUNA STATE",
+        "institution_type": "university",
+        "ownership": null,
+        "state": "Kaduna",
+        "jamb_code": null
+      },
+      {
+        "id": "a6c5e40c-8661-43c9-bc58-27fba03396f7",
+        "name": "AIR FORCE INSTITUTE OF TECHNOLOGY (ND), KADUNA, KADUNA STATE",
+        "institution_type": "monotechnic",
+        "ownership": null,
+        "state": "Kaduna",
+        "jamb_code": null
+      },
+      {
+        "id": "8a5c925d-ffec-4a67-85f0-847bcf9735cd",
+        "name": "AIR FORCE INSTITUTE OF TECHNOLOGY, KADUNA, KADUNA STATE",
+        "institution_type": "polytechnic",
+        "ownership": null,
+        "state": "Kaduna",
+        "jamb_code": null
+      },
+      {
+        "id": "acf18ff9-e674-45a8-bc0f-def05222c25c",
+        "name": "AJAYI CROWTHER UNIVERSITY, OYO, OYO STATE",
+        "institution_type": "university",
+        "ownership": null,
+        "state": "Oyo",
+        "jamb_code": null
+      },
+      {
+        "id": "e083189f-4f6b-421a-9c5b-f22b2db9067c",
+        "name": "AJAYI POLYTECHNIC, ADO/IKERE EXPRESS WAY, IKERE-EKITI, EKITI STATE",
+        "institution_type": "polytechnic",
+        "ownership": null,
+        "state": "Ekiti",
+        "jamb_code": null
+      },
+      {
+        "id": "cba3fd83-2f38-4914-99ed-8598f179f5d2",
+        "name": "AKWA IBOM STATE COLLEGE OF ARTS AND SCIENCE NUNG, UKIM, AKWA IBOM STATE",
+        "institution_type": "polytechnic",
+        "ownership": null,
+        "state": "Akwa Ibom",
+        "jamb_code": null
+      },
+      {
+        "id": "2c10db00-d27f-469b-acee-a2aaf1643dd1",
+        "name": "AKWA IBOM STATE COLLEGE OF EDU, AFAHA-NSIT (AFFL TO UNI UYO), AKWA IBOM STATE",
+        "institution_type": "college_of_education",
+        "ownership": null,
+        "state": "Akwa Ibom",
+        "jamb_code": null
+      },
+      {
+        "id": "9469b8f7-2dba-4874-95b5-f26c60ab9f05",
+        "name": "AKWA IBOM STATE UNIVERSITY, IKOT-AKPADEN, AKWA IBOM STATE",
+        "institution_type": "university",
+        "ownership": null,
+        "state": "Akwa Ibom",
+        "jamb_code": null
+      },
+      {
+        "id": "8c8b775f-c684-45ed-9038-cea9ea3e5f5c",
+        "name": "AKWA-IBOM STATE COLLEGE OF EDUCATION, AFAHA-NSIT, AKWA IBOM STATE",
+        "institution_type": "college_of_education",
+        "ownership": null,
+        "state": "Akwa Ibom",
+        "jamb_code": null
+      },
+      {
+        "id": "24bf33d8-4611-413a-8b56-0c387ea0b090",
+        "name": "AKWA-IBOM STATE POLYTECHNIC, IKOT-OSURUA, AKWA IBOM STATE",
+        "institution_type": "polytechnic",
+        "ownership": null,
+        "state": "Akwa Ibom",
+        "jamb_code": null
+      },
+      {
+        "id": "7ed5b625-7db0-4417-992a-8a4e700a1bc9",
+        "name": "AL-HIKMAH UNIVERSITY, ILORIN, KWARA STATE",
+        "institution_type": "university",
+        "ownership": null,
+        "state": "Kwara",
+        "jamb_code": null
+      },
+      {
+        "id": "bf8b2194-3832-4e29-984f-f13b8afdec6a",
+        "name": "AL-IBADAN COLLEGE OF EDUCATION, IBADAN, OYO STATE",
+        "institution_type": "college_of_education",
+        "ownership": null,
+        "state": "Oyo",
+        "jamb_code": null
+      },
+      {
+        "id": "1e2f08ff-cbf3-4fe8-bec3-8762c0970d28",
+        "name": "ALHIKMA COLLEGE OF EDUCATION, ANKPA, KOGI STATE",
+        "institution_type": "college_of_education",
+        "ownership": null,
+        "state": "Kogi",
+        "jamb_code": null
+      },
+      {
+        "id": "628cacea-5ef8-4b5e-bba0-47faa824ffd3",
+        "name": "AMBROSE ALLI UNIVERSITY, EKPOMA, EDO STATE",
+        "institution_type": "university",
+        "ownership": null,
+        "state": "Edo",
+        "jamb_code": null
+      },
+      {
+        "id": "f0d0304d-82f3-4523-8f9d-60c20b8e05d3",
+        "name": "AMINU KANO COLLEGE OF ISLAMIC AND LEGAL STUDIES, KANO, KANO STATE",
+        "institution_type": "other",
+        "ownership": null,
+        "state": "Kano",
+        "jamb_code": null
+      },
+      {
+        "id": "70d14abd-fb7b-4ba2-9dea-4a5dd245e261",
+        "name": "AMINU KANO TEACHING HOSPITAL, SCHOOL OF HEALTH INFO MANAGEMENT, KANO, KANO STATE",
+        "institution_type": "monotechnic",
+        "ownership": null,
+        "state": "Kano",
+        "jamb_code": null
+      },
+      {
+        "id": "3d64ccda-b1ec-4b22-aa27-60af2786ec0b",
+        "name": "ARABIC AND ISLAMIC COLLEGE OF EDUCATION, POTISKUM, YOBE STATE",
+        "institution_type": "college_of_education",
+        "ownership": null,
+        "state": "Yobe",
+        "jamb_code": null
+      },
+      {
+        "id": "288f3700-03fb-4959-bcab-f5f37921598c",
+        "name": "COLLEGE OF EDUCATION, AGBOR, DELTA STATE",
+        "institution_type": "college_of_education",
+        "ownership": null,
+        "state": "Delta",
+        "jamb_code": null
+      },
+      {
+        "id": "09169fd8-d6bc-44a0-bb3a-59e59d66d242",
+        "name": "COLLEGE OF EDUCATION, AGBOR, DELTA STATE. (AFFL TO DELTA STATE UNIV, ABRAKA)",
+        "institution_type": "college_of_education",
+        "ownership": null,
+        "state": "Delta",
+        "jamb_code": null
+      },
+      {
+        "id": "7c4fec7f-1d7d-434c-9c51-2c1144dc6ddf",
+        "name": "COLLEGE OF EDUCATION, AKWANGA, NASARAWA STATE",
+        "institution_type": "college_of_education",
+        "ownership": null,
+        "state": "Nasarawa",
+        "jamb_code": null
+      },
+      {
+        "id": "a2ba6fee-3de1-4e97-9157-55e1b310c5e3",
+        "name": "CROSS RIVER STATE COL. OF EDU, AKAMKPA, (AFFL TO UNI CALABAR), CROSS RIVER STATE",
+        "institution_type": "college_of_education",
+        "ownership": null,
+        "state": "Cross River",
+        "jamb_code": null
+      },
+      {
+        "id": "f6edbcc8-a58f-4a72-9c24-2b46c3fee3ee",
+        "name": "CROSS RIVER STATE COLLEGE OF EDUCATION, AKAMKPA, CROSS RIVER STATE",
+        "institution_type": "college_of_education",
+        "ownership": null,
+        "state": "Cross River",
+        "jamb_code": null
+      },
+      {
+        "id": "8c339b15-d841-4b6c-b789-daa42f2e58b2",
+        "name": "UNIVERSITY OF ABUJA, GWAGWALADA, ABUJA, FCT",
+        "institution_type": "university",
+        "ownership": null,
+        "state": "FCT",
+        "jamb_code": null
+      }
+    ]
+  }
+]

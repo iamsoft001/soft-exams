@@ -1,0 +1,1311 @@
+{
+  "total_missing": 12745,
+  "missing_with_course_id": 0,
+  "missing_without_course_id": 12745,
+  "breakdown": [
+    {
+      "group": "3 | ARTS | Approved",
+      "count": 1037
+    },
+    {
+      "group": "35 | EDUCATION | Approved",
+      "count": 977
+    },
+    {
+      "group": "21 | SCIENCES | Approved",
+      "count": 531
+    },
+    {
+      "group": "3 | COLLEGES OF EDUCATION | Approved",
+      "count": 433
+    },
+    {
+      "group": "3 | SCIENCES | Approved",
+      "count": 415
+    },
+    {
+      "group": "22 | EDUCATION | Approved",
+      "count": 385
+    },
+    {
+      "group": "21 | SOCIAL SCIENCES | Approved",
+      "count": 370
+    },
+    {
+      "group": "3 | COLLEGES OF EDUCATION | Pending",
+      "count": 352
+    },
+    {
+      "group": "21 | MEDICAL | Approved",
+      "count": 319
+    },
+    {
+      "group": "17 | EDUCATION | Approved",
+      "count": 289
+    },
+    {
+      "group": "4 | ARTS | Approved",
+      "count": 254
+    },
+    {
+      "group": "2 | ARTS | Approved",
+      "count": 245
+    },
+    {
+      "group": "22 | SCIENCES | Approved",
+      "count": 199
+    },
+    {
+      "group": "17 | SCIENCES | Approved",
+      "count": 196
+    },
+    {
+      "group": "11 | HEALTH | Approved",
+      "count": 179
+    },
+    {
+      "group": "12 | NATIONAL DIPLOMA | Approved",
+      "count": 167
+    },
+    {
+      "group": "21 | ADMINISTRATION | Approved",
+      "count": 166
+    },
+    {
+      "group": "11 | NATIONAL DIPLOMA | Approved",
+      "count": 166
+    },
+    {
+      "group": "21 | MED/PHARM/HEALTH SCIENCES | Approved",
+      "count": 163
+    },
+    {
+      "group": "12 | SOCIAL SCIENCE | Approved",
+      "count": 152
+    },
+    {
+      "group": "22 | SOCIAL SCIENCES | Approved",
+      "count": 141
+    },
+    {
+      "group": "8 | NATIONAL DIPLOMA | Approved",
+      "count": 141
+    },
+    {
+      "group": "4 | SCIENCES | Approved",
+      "count": 126
+    },
+    {
+      "group": "2 | SCIENCES | Approved",
+      "count": 120
+    },
+    {
+      "group": "4 | COLLEGES OF EDUCATION | Pending",
+      "count": 116
+    },
+    {
+      "group": "2 | COLLEGES OF EDUCATION | Pending",
+      "count": 114
+    },
+    {
+      "group": "14 | ENGINEERING/TECH/ENV | Approved",
+      "count": 108
+    },
+    {
+      "group": "13 | NATIONAL DIPLOMA | Approved",
+      "count": 108
+    },
+    {
+      "group": "4 | COLLEGES OF EDUCATION | Approved",
+      "count": 102
+    },
+    {
+      "group": "17 | SOCIAL SCIENCES | Approved",
+      "count": 101
+    },
+    {
+      "group": "14 | SOCIAL SCIENCE | Approved",
+      "count": 100
+    },
+    {
+      "group": "21 | ENGINEERING | Approved",
+      "count": 98
+    },
+    {
+      "group": "22 | MEDICAL | Approved",
+      "count": 96
+    },
+    {
+      "group": "14 | NATIONAL DIPLOMA | Approved",
+      "count": 92
+    },
+    {
+      "group": "12 | NATIONAL DIPLOMA | Pending",
+      "count": 88
+    },
+    {
+      "group": "2 | COLLEGES OF EDUCATION | Approved",
+      "count": 85
+    },
+    {
+      "group": "21 | SCIENCES | Pending",
+      "count": 81
+    },
+    {
+      "group": "22 | ENGINEERING | Approved",
+      "count": 81
+    },
+    {
+      "group": "21 | EDUCATION | Approved",
+      "count": 81
+    },
+    {
+      "group": "13 | HEALTH | Approved",
+      "count": 81
+    },
+    {
+      "group": "8 | ENGINEERING/TECH/ENV | Approved",
+      "count": 80
+    },
+    {
+      "group": "14 | NATIONAL DIPLOMA | Pending",
+      "count": 79
+    },
+    {
+      "group": "21 | ENGINEERING/TECH/ENV | Approved",
+      "count": 76
+    },
+    {
+      "group": "8 | NATIONAL DIPLOMA | Pending",
+      "count": 73
+    },
+    {
+      "group": "17 | ENGINEERING | Approved",
+      "count": 73
+    },
+    {
+      "group": "8 | SOCIAL SCIENCE | Approved",
+      "count": 72
+    },
+    {
+      "group": "12 | HEALTH | Approved",
+      "count": 71
+    },
+    {
+      "group": "21 | ARTS | Approved",
+      "count": 70
+    },
+    {
+      "group": "17 | MEDICAL | Approved",
+      "count": 68
+    },
+    {
+      "group": "36 | EDUCATION | Approved",
+      "count": 66
+    },
+    {
+      "group": "22 | ARTS | Approved",
+      "count": 61
+    },
+    {
+      "group": "12 | ENGINEERING/TECH/ENV | Approved",
+      "count": 60
+    },
+    {
+      "group": "13 | NATIONAL DIPLOMA | Pending",
+      "count": 60
+    },
+    {
+      "group": "22 | AGRICULTURE | Approved",
+      "count": 60
+    },
+    {
+      "group": "17 | ENGINEERING/TECH/ENV | Approved",
+      "count": 59
+    },
+    {
+      "group": "17 | ARTS | Approved",
+      "count": 59
+    },
+    {
+      "group": "1 | COLLEGES OF EDUCATION | Approved",
+      "count": 57
+    },
+    {
+      "group": "17 | ADMINISTRATION | Approved",
+      "count": 53
+    },
+    {
+      "group": "22 | ADMINISTRATION | Approved",
+      "count": 52
+    },
+    {
+      "group": "22 | MED/PHARM/HEALTH SCIENCES | Approved",
+      "count": 52
+    },
+    {
+      "group": "7 | NATIONAL DIPLOMA | Approved",
+      "count": 50
+    },
+    {
+      "group": "11 | NATIONAL DIPLOMA | Pending",
+      "count": 50
+    },
+    {
+      "group": "43 | EDUCATION | Approved",
+      "count": 50
+    },
+    {
+      "group": "21 | MEDICAL | Pending",
+      "count": 48
+    },
+    {
+      "group": "17 | AGRICULTURE | Approved",
+      "count": 47
+    },
+    {
+      "group": "35 | SCIENCES | Approved",
+      "count": 47
+    },
+    {
+      "group": "17 | MED/PHARM/HEALTH SCIENCES | Approved",
+      "count": 47
+    },
+    {
+      "group": "21 | SOCIAL SCIENCES | Pending",
+      "count": 43
+    },
+    {
+      "group": "36 | EDUCATION | Pending",
+      "count": 42
+    },
+    {
+      "group": "12 | SCIENCE | Approved",
+      "count": 42
+    },
+    {
+      "group": "21 | ADMINISTRATION | Pending",
+      "count": 40
+    },
+    {
+      "group": "18 | EDUCATION | Approved",
+      "count": 40
+    },
+    {
+      "group": "0 | ENGINEERING | Pending",
+      "count": 37
+    },
+    {
+      "group": "43 | MEDICAL | Approved",
+      "count": 33
+    },
+    {
+      "group": "0 | ADMINISTRATION | Pending",
+      "count": 33
+    },
+    {
+      "group": "19 | SCIENCES | Approved",
+      "count": 32
+    },
+    {
+      "group": "19 | ENGINEERING | Approved",
+      "count": 31
+    },
+    {
+      "group": "0 | SCIENCES | Pending",
+      "count": 31
+    },
+    {
+      "group": "43 | SCIENCES | Approved",
+      "count": 30
+    },
+    {
+      "group": "21 | ARTS AND HUMANITIES | Approved",
+      "count": 29
+    },
+    {
+      "group": "23 | SOCIAL SCIENCES | Approved",
+      "count": 29
+    },
+    {
+      "group": "21 | AGRICULTURE | Approved",
+      "count": 29
+    },
+    {
+      "group": "5 | NATIONAL DIPLOMA | Approved",
+      "count": 28
+    },
+    {
+      "group": "21 | LAW | Approved",
+      "count": 27
+    },
+    {
+      "group": "23 | SCIENCES | Approved",
+      "count": 26
+    },
+    {
+      "group": "14 | HEALTH | Approved",
+      "count": 26
+    },
+    {
+      "group": "22 | ENGINEERING/TECH/ENV | Approved",
+      "count": 26
+    },
+    {
+      "group": "35 | SOCIAL SCIENCES | Approved",
+      "count": 25
+    },
+    {
+      "group": "8 | AGRICULTURE | Approved",
+      "count": 25
+    },
+    {
+      "group": "17 | ARTS AND HUMANITIES | Approved",
+      "count": 24
+    },
+    {
+      "group": "18 | SCIENCES | Approved",
+      "count": 24
+    },
+    {
+      "group": "14 | AGRICULTURE | Approved",
+      "count": 24
+    },
+    {
+      "group": "7 | HEALTH | Approved",
+      "count": 22
+    },
+    {
+      "group": "23 | MEDICAL | Approved",
+      "count": 22
+    },
+    {
+      "group": "11 | SOCIAL SCIENCE | Approved",
+      "count": 22
+    },
+    {
+      "group": "40 | COLLEGES OF EDUCATION | Pending",
+      "count": 22
+    },
+    {
+      "group": "23 | ENGINEERING | Approved",
+      "count": 21
+    },
+    {
+      "group": "22 | SOCIAL SCIENCE | Approved",
+      "count": 21
+    },
+    {
+      "group": "23 | ADMINISTRATION | Approved",
+      "count": 20
+    },
+    {
+      "group": "21 | ENGINEERING | Pending",
+      "count": 20
+    },
+    {
+      "group": "22 | ARTS AND HUMANITIES | Approved",
+      "count": 19
+    },
+    {
+      "group": "2 | ENGINEERING | Approved",
+      "count": 19
+    },
+    {
+      "group": "35 | ARTS | Approved",
+      "count": 19
+    },
+    {
+      "group": "35 | ARTS AND HUMANITIES | Approved",
+      "count": 19
+    },
+    {
+      "group": "23 | EDUCATION | Approved",
+      "count": 19
+    },
+    {
+      "group": "0 | SOCIAL SCIENCES | Pending",
+      "count": 19
+    },
+    {
+      "group": "0 | MEDICAL | Pending",
+      "count": 18
+    },
+    {
+      "group": "18 | AGRICULTURE | Approved",
+      "count": 18
+    },
+    {
+      "group": "11 | ENGINEERING/TECH/ENV | Approved",
+      "count": 17
+    },
+    {
+      "group": "37 | MEDICAL | Approved",
+      "count": 17
+    },
+    {
+      "group": "8 | SCIENCE | Approved",
+      "count": 17
+    },
+    {
+      "group": "13 | SOCIAL SCIENCE | Approved",
+      "count": 17
+    },
+    {
+      "group": "39 | SCIENCES | Approved",
+      "count": 17
+    },
+    {
+      "group": "7 | SOCIAL SCIENCE | Approved",
+      "count": 17
+    },
+    {
+      "group": "18 | ENGINEERING/TECH/ENV | Approved",
+      "count": 17
+    },
+    {
+      "group": "43 | MED/PHARM/HEALTH SCIENCES | Approved",
+      "count": 16
+    },
+    {
+      "group": "7 | NATIONAL DIPLOMA | Pending",
+      "count": 16
+    },
+    {
+      "group": "7 | AGRICULTURE | Approved",
+      "count": 16
+    },
+    {
+      "group": "5 | HEALTH | Approved",
+      "count": 16
+    },
+    {
+      "group": "0 | AGRICULTURE | Pending",
+      "count": 16
+    },
+    {
+      "group": "35 | MED/PHARM/HEALTH SCIENCES | Approved",
+      "count": 16
+    },
+    {
+      "group": "14 | SCIENCE | Approved",
+      "count": 16
+    },
+    {
+      "group": "11 | SCIENCE | Approved",
+      "count": 15
+    },
+    {
+      "group": "12 | SCIENCES | Approved",
+      "count": 15
+    },
+    {
+      "group": "39 | SOCIAL SCIENCES | Approved",
+      "count": 15
+    },
+    {
+      "group": "23 | ENGINEERING | Pending",
+      "count": 14
+    },
+    {
+      "group": "39 | ADMINISTRATION | Approved",
+      "count": 14
+    },
+    {
+      "group": "13 | AGRICULTURE | Approved",
+      "count": 14
+    },
+    {
+      "group": "8 | HEALTH | Approved",
+      "count": 14
+    },
+    {
+      "group": "23 | ENGINEERING/TECH/ENV | Approved",
+      "count": 13
+    },
+    {
+      "group": "7 | SCIENCE | Approved",
+      "count": 13
+    },
+    {
+      "group": "35 | ADMINISTRATION | Approved",
+      "count": 13
+    },
+    {
+      "group": "22 | SCIENCES | Pending",
+      "count": 13
+    },
+    {
+      "group": "36 | ARTS | Pending",
+      "count": 12
+    },
+    {
+      "group": "21 | LAW/LEGAL STUDIES | Approved",
+      "count": 12
+    },
+    {
+      "group": "7 | ENGINEERING/TECH/ENV | Approved",
+      "count": 12
+    },
+    {
+      "group": "35 | MEDICAL | Approved",
+      "count": 12
+    },
+    {
+      "group": "35 | ENGINEERING | Approved",
+      "count": 12
+    },
+    {
+      "group": "19 | ENGINEERING/TECH/ENV | Approved",
+      "count": 12
+    },
+    {
+      "group": "23 | SCIENCES | Pending",
+      "count": 11
+    },
+    {
+      "group": "43 | MEDICAL | Pending",
+      "count": 11
+    },
+    {
+      "group": "14 | SCIENCES | Approved",
+      "count": 11
+    },
+    {
+      "group": "19 | AGRICULTURE | Approved",
+      "count": 11
+    },
+    {
+      "group": "21 | HEALTH | Approved",
+      "count": 10
+    },
+    {
+      "group": "19 | SCIENCES | Pending",
+      "count": 10
+    },
+    {
+      "group": "19 | SOCIAL SCIENCES | Approved",
+      "count": 10
+    },
+    {
+      "group": "39 | MEDICAL | Approved",
+      "count": 10
+    },
+    {
+      "group": "39 | ARTS | Approved",
+      "count": 10
+    },
+    {
+      "group": "37 | MEDICAL | Pending",
+      "count": 9
+    },
+    {
+      "group": "2 | ADMINISTRATION | Approved",
+      "count": 9
+    },
+    {
+      "group": "39 | EDUCATION | Approved",
+      "count": 9
+    },
+    {
+      "group": "43 | AGRICULTURE | Approved",
+      "count": 9
+    },
+    {
+      "group": "18 | ADMINISTRATION | Approved",
+      "count": 9
+    },
+    {
+      "group": "23 | ARTS AND HUMANITIES | Approved",
+      "count": 9
+    },
+    {
+      "group": "23 | ADMINISTRATION | Pending",
+      "count": 8
+    },
+    {
+      "group": "21 | LAW | Pending",
+      "count": 8
+    },
+    {
+      "group": "22 | LAW | Approved",
+      "count": 8
+    },
+    {
+      "group": "37 | ENGINEERING | Pending",
+      "count": 8
+    },
+    {
+      "group": "0 | ARTS | Pending",
+      "count": 8
+    },
+    {
+      "group": "19 | ADMINISTRATION | Approved",
+      "count": 8
+    },
+    {
+      "group": "18 | MED/PHARM/HEALTH SCIENCES | Approved",
+      "count": 8
+    },
+    {
+      "group": "19 | MED/PHARM/HEALTH SCIENCES | Approved",
+      "count": 8
+    },
+    {
+      "group": "4 | ENGINEERING/TECH/ENV | Approved",
+      "count": 8
+    },
+    {
+      "group": "22 | SOCIAL SCIENCES | Pending",
+      "count": 8
+    },
+    {
+      "group": "23 | AGRICULTURE | Approved",
+      "count": 7
+    },
+    {
+      "group": "21 | EDUCATION | Pending",
+      "count": 7
+    },
+    {
+      "group": "1 | ADMINISTRATION | Approved",
+      "count": 7
+    },
+    {
+      "group": "36 | SCIENCES | Pending",
+      "count": 6
+    },
+    {
+      "group": "37 | SCIENCES | Pending",
+      "count": 6
+    },
+    {
+      "group": "13 | MEDICAL | Approved",
+      "count": 6
+    },
+    {
+      "group": "12 | AGRICULTURE | Approved",
+      "count": 6
+    },
+    {
+      "group": "35 | AGRICULTURE | Approved",
+      "count": 6
+    },
+    {
+      "group": "18 | ENGINEERING | Approved",
+      "count": 6
+    },
+    {
+      "group": "17 | SOCIAL SCIENCE | Approved",
+      "count": 6
+    },
+    {
+      "group": "13 | SCIENCE | Approved",
+      "count": 6
+    },
+    {
+      "group": "13 | ENGINEERING/TECH/ENV | Approved",
+      "count": 6
+    },
+    {
+      "group": "22 | HEALTH | Approved",
+      "count": 6
+    },
+    {
+      "group": "4 | SOCIAL SCIENCE | Approved",
+      "count": 6
+    },
+    {
+      "group": "37 | SCIENCES | Approved",
+      "count": 5
+    },
+    {
+      "group": "8 | SCIENCES | Approved",
+      "count": 5
+    },
+    {
+      "group": "3 | EDUCATION | Approved",
+      "count": 5
+    },
+    {
+      "group": "17 | HEALTH | Approved",
+      "count": 5
+    },
+    {
+      "group": "11 | SCIENCES | Approved",
+      "count": 5
+    },
+    {
+      "group": "17 | LAW | Approved",
+      "count": 5
+    },
+    {
+      "group": "22 | MEDICAL | Pending",
+      "count": 5
+    },
+    {
+      "group": "3 | NATIONAL DIPLOMA | Pending",
+      "count": 5
+    },
+    {
+      "group": "36 | SOCIAL SCIENCES | Pending",
+      "count": 4
+    },
+    {
+      "group": "23 | SOCIAL SCIENCES | Pending",
+      "count": 4
+    },
+    {
+      "group": "23 | AGRICULTURE | Pending",
+      "count": 4
+    },
+    {
+      "group": "21 | ARTS | Pending",
+      "count": 4
+    },
+    {
+      "group": "43 | SCIENCES | Pending",
+      "count": 4
+    },
+    {
+      "group": "19 | MEDICAL | Approved",
+      "count": 4
+    },
+    {
+      "group": "23 | ARTS | Approved",
+      "count": 4
+    },
+    {
+      "group": "22 | EDUCATION | Pending",
+      "count": 4
+    },
+    {
+      "group": "19 | ENGINEERING | Pending",
+      "count": 3
+    },
+    {
+      "group": "43 | SOCIAL SCIENCES | Approved",
+      "count": 3
+    },
+    {
+      "group": "2 | SOCIAL SCIENCES | Approved",
+      "count": 3
+    },
+    {
+      "group": "2 | MEDICAL | Approved",
+      "count": 3
+    },
+    {
+      "group": "5 | SCIENCE | Approved",
+      "count": 3
+    },
+    {
+      "group": "12 | MEDICAL | Approved",
+      "count": 3
+    },
+    {
+      "group": "5 | MEDICAL | Approved",
+      "count": 3
+    },
+    {
+      "group": "18 | MEDICAL | Approved",
+      "count": 3
+    },
+    {
+      "group": "19 | EDUCATION | Approved",
+      "count": 3
+    },
+    {
+      "group": "12 | COLLEGES OF EDUCATION | Pending",
+      "count": 3
+    },
+    {
+      "group": "4 | AGRICULTURE | Approved",
+      "count": 3
+    },
+    {
+      "group": "39 | SOCIAL SCIENCES | Pending",
+      "count": 3
+    },
+    {
+      "group": "36 | ADMINISTRATION | Pending",
+      "count": 2
+    },
+    {
+      "group": "21 | NATIONAL DIPLOMA | Pending",
+      "count": 2
+    },
+    {
+      "group": "21 | NATIONAL DIPLOMA | Approved",
+      "count": 2
+    },
+    {
+      "group": "21 | SOCIAL SCIENCE | Approved",
+      "count": 2
+    },
+    {
+      "group": "14 | SOCIAL SCIENCES | Approved",
+      "count": 2
+    },
+    {
+      "group": "11 | MEDICAL | Approved",
+      "count": 2
+    },
+    {
+      "group": "5 | ENGINEERING | Approved",
+      "count": 2
+    },
+    {
+      "group": "5 | SOCIAL SCIENCES | Approved",
+      "count": 2
+    },
+    {
+      "group": "43 | ENGINEERING | Approved",
+      "count": 2
+    },
+    {
+      "group": "35 | ENGINEERING/TECH/ENV | Approved",
+      "count": 2
+    },
+    {
+      "group": "18 | SOCIAL SCIENCES | Approved",
+      "count": 2
+    },
+    {
+      "group": "13 | ENGINEERING | Approved",
+      "count": 2
+    },
+    {
+      "group": "13 | SOCIAL SCIENCES | Approved",
+      "count": 2
+    },
+    {
+      "group": "11 | AGRICULTURE | Approved",
+      "count": 2
+    },
+    {
+      "group": "5 | NATIONAL DIPLOMA | Pending",
+      "count": 2
+    },
+    {
+      "group": "17 | LAW/LEGAL STUDIES | Approved",
+      "count": 2
+    },
+    {
+      "group": "35 | COLLEGES OF EDUCATION | Pending",
+      "count": 2
+    },
+    {
+      "group": "22 | AGRICULTURE | Pending",
+      "count": 2
+    },
+    {
+      "group": "22 | LAW/LEGAL STUDIES | Approved",
+      "count": 2
+    },
+    {
+      "group": "22 | ARTS | Pending",
+      "count": 2
+    },
+    {
+      "group": "40 | COLLEGES OF EDUCATION | Approved",
+      "count": 2
+    },
+    {
+      "group": "14 | SOCIAL SCIENCES | Pending",
+      "count": 2
+    },
+    {
+      "group": "14 | ADMINISTRATION | Pending",
+      "count": 2
+    },
+    {
+      "group": "37 | MED/PHARM/HEALTH SCIENCES | Approved",
+      "count": 1
+    },
+    {
+      "group": "2 | AGRICULTURE | Approved",
+      "count": 1
+    },
+    {
+      "group": "11 | COLLEGES OF EDUCATION | Pending",
+      "count": 1
+    },
+    {
+      "group": "39 | MED/PHARM/HEALTH SCIENCES | Approved",
+      "count": 1
+    },
+    {
+      "group": "39 | HEALTH | Approved",
+      "count": 1
+    },
+    {
+      "group": "7 | COLLEGES OF EDUCATION | Approved",
+      "count": 1
+    },
+    {
+      "group": "5 | SCIENCES | Approved",
+      "count": 1
+    },
+    {
+      "group": "7 | SCIENCES | Approved",
+      "count": 1
+    },
+    {
+      "group": "36 | ENGINEERING | Approved",
+      "count": 1
+    },
+    {
+      "group": "36 | ADMINISTRATION | Approved",
+      "count": 1
+    },
+    {
+      "group": "7 | MEDICAL | Approved",
+      "count": 1
+    },
+    {
+      "group": "8 | ARTS | Approved",
+      "count": 1
+    },
+    {
+      "group": "4 | NATIONAL DIPLOMA | Pending",
+      "count": 1
+    },
+    {
+      "group": "22 | ENGINEERING | Pending",
+      "count": 1
+    },
+    {
+      "group": "21 | AGRICULTURE | Pending",
+      "count": 1
+    },
+    {
+      "group": "22 | NATIONAL DIPLOMA | Pending",
+      "count": 1
+    },
+    {
+      "group": "39 | AGRICULTURE | Approved",
+      "count": 1
+    },
+    {
+      "group": "13 | SCIENCES | Approved",
+      "count": 1
+    },
+    {
+      "group": "4 | HEALTH | Approved",
+      "count": 1
+    },
+    {
+      "group": "39 | MEDICAL | Pending",
+      "count": 1
+    },
+    {
+      "group": "39 | ADMINISTRATION | Pending",
+      "count": 1
+    },
+    {
+      "group": "39 | SCIENCES | Pending",
+      "count": 1
+    },
+    {
+      "group": "14 | ARTS | Approved",
+      "count": 1
+    },
+    {
+      "group": "17 | SOCIAL SCIENCES | Pending",
+      "count": 1
+    },
+    {
+      "group": "13 | ENGINEERING | Pending",
+      "count": 1
+    },
+    {
+      "group": "11 | SCIENCES | Pending",
+      "count": 1
+    },
+    {
+      "group": "11 | ENGINEERING | Pending",
+      "count": 1
+    },
+    {
+      "group": "23 | LAW | Approved",
+      "count": 1
+    },
+    {
+      "group": "40 | ARTS | Approved",
+      "count": 1
+    }
+  ],
+  "samples": [
+    {
+      "institution": "ABRAHAM ADESANYA POLYTECHNIC, IJEBU-IGBO, OGUN STATE",
+      "programme_id": 31186,
+      "course_id": 0,
+      "title": "QUANTITY SURVEYING ",
+      "department": "NATIONAL DIPLOMA",
+      "category": 14,
+      "status": "Approved"
+    },
+    {
+      "institution": "ABRAHAM ADESANYA POLYTECHNIC, IJEBU-IGBO, OGUN STATE",
+      "programme_id": 31187,
+      "course_id": 0,
+      "title": "BUILDING TECHNOLOGY",
+      "department": "NATIONAL DIPLOMA",
+      "category": 14,
+      "status": "Approved"
+    },
+    {
+      "institution": "ABRAHAM ADESANYA POLYTECHNIC, IJEBU-IGBO, OGUN STATE",
+      "programme_id": 31188,
+      "course_id": 0,
+      "title": "ARCHITECTURAL TECHNOLOGY",
+      "department": "NATIONAL DIPLOMA",
+      "category": 14,
+      "status": "Approved"
+    },
+    {
+      "institution": "ABRAHAM ADESANYA POLYTECHNIC, IJEBU-IGBO, OGUN STATE",
+      "programme_id": 31189,
+      "course_id": 0,
+      "title": "ESTATE MANAGEMENT AND VALUATION",
+      "department": "NATIONAL DIPLOMA",
+      "category": 14,
+      "status": "Approved"
+    },
+    {
+      "institution": "ABRAHAM ADESANYA POLYTECHNIC, IJEBU-IGBO, OGUN STATE",
+      "programme_id": 37299,
+      "course_id": 0,
+      "title": "PUBLIC ADMINISTRATION",
+      "department": "SOCIAL SCIENCE",
+      "category": 14,
+      "status": "Approved"
+    },
+    {
+      "institution": "BENUE STATE POLYTECHNIC, UGBOKOLO, BENUE STATE",
+      "programme_id": 34312,
+      "course_id": 0,
+      "title": "BANKING & FINANCE",
+      "department": "SOCIAL SCIENCE",
+      "category": 14,
+      "status": "Approved"
+    },
+    {
+      "institution": "BENUE STATE POLYTECHNIC, UGBOKOLO, BENUE STATE",
+      "programme_id": 34313,
+      "course_id": 0,
+      "title": "Welding & Fabrication Engineering Technology",
+      "department": "ENGINEERING/TECH/ENV",
+      "category": 14,
+      "status": "Approved"
+    },
+    {
+      "institution": "NATIONAL INSTITUTE FOR SPORTS, SURULERE, LAGOS STATE",
+      "programme_id": 31588,
+      "course_id": 0,
+      "title": "PARAMEDICS TECHNOLOGY",
+      "department": "NATIONAL DIPLOMA",
+      "category": 7,
+      "status": "Approved"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26735,
+      "course_id": 0,
+      "title": "HISTORY & DIPLOMATIC STUDIES",
+      "department": "EDUCATION",
+      "category": 36,
+      "status": "Pending"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26736,
+      "course_id": 0,
+      "title": "HISTORY AND DIPLOMATIC STUDIES",
+      "department": "ARTS",
+      "category": 36,
+      "status": "Pending"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26737,
+      "course_id": 0,
+      "title": "CHRISTIAN RELIGIOUS STUDIES",
+      "department": "EDUCATION",
+      "category": 36,
+      "status": "Pending"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26738,
+      "course_id": 0,
+      "title": "CHRISTIAN RELIGIOUS STUDIES",
+      "department": "ARTS",
+      "category": 36,
+      "status": "Pending"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26739,
+      "course_id": 0,
+      "title": "ISLAMIC STUDIES",
+      "department": "EDUCATION",
+      "category": 36,
+      "status": "Pending"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26740,
+      "course_id": 0,
+      "title": "ISLAMIC STUDIES",
+      "department": "ARTS",
+      "category": 36,
+      "status": "Pending"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26741,
+      "course_id": 0,
+      "title": "FINE ARTS",
+      "department": "EDUCATION",
+      "category": 36,
+      "status": "Pending"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26742,
+      "course_id": 0,
+      "title": "FINE ARTS",
+      "department": "ARTS",
+      "category": 36,
+      "status": "Pending"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26743,
+      "course_id": 0,
+      "title": "THEATRE & PERFORMING ARTS",
+      "department": "ARTS",
+      "category": 36,
+      "status": "Pending"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26744,
+      "course_id": 0,
+      "title": "MUSIC",
+      "department": "EDUCATION",
+      "category": 36,
+      "status": "Pending"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26745,
+      "course_id": 0,
+      "title": "MUSIC",
+      "department": "ARTS",
+      "category": 36,
+      "status": "Pending"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26746,
+      "course_id": 0,
+      "title": "BIOLOGY",
+      "department": "EDUCATION",
+      "category": 36,
+      "status": "Pending"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26747,
+      "course_id": 0,
+      "title": "BIOLOGY",
+      "department": "SCIENCES",
+      "category": 36,
+      "status": "Pending"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26748,
+      "course_id": 0,
+      "title": "CHEMISTRY",
+      "department": "EDUCATION",
+      "category": 36,
+      "status": "Pending"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26749,
+      "course_id": 0,
+      "title": "CHEMISTRY",
+      "department": "SCIENCES",
+      "category": 36,
+      "status": "Pending"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26750,
+      "course_id": 0,
+      "title": "PHYSICS",
+      "department": "EDUCATION",
+      "category": 36,
+      "status": "Pending"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26751,
+      "course_id": 0,
+      "title": "PHYSICS",
+      "department": "SCIENCES",
+      "category": 36,
+      "status": "Pending"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26752,
+      "course_id": 0,
+      "title": "MATHEMATICS",
+      "department": "EDUCATION",
+      "category": 36,
+      "status": "Pending"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26753,
+      "course_id": 0,
+      "title": "MATHEMATICS",
+      "department": "SCIENCES",
+      "category": 36,
+      "status": "Pending"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26754,
+      "course_id": 0,
+      "title": "STATISTICS",
+      "department": "EDUCATION",
+      "category": 36,
+      "status": "Pending"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26755,
+      "course_id": 0,
+      "title": "STATISTICS",
+      "department": "SCIENCES",
+      "category": 36,
+      "status": "Pending"
+    },
+    {
+      "institution": "LAGOS STATE UNIVERSITY OF EDUCATION, OTO/IJANIKIN, LAGOS STATE",
+      "programme_id": 26756,
+      "course_id": 0,
+      "title": "INTEGRATED SCIENCE",
+      "department": "EDUCATION",
+      "category": 36,
+      "status": "Pending"
+    }
+  ]
+}
