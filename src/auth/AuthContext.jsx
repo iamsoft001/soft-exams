@@ -68,10 +68,30 @@ export function AuthProvider({ children }) {
     refresh_token: data.refresh_token
   })
 },
-    signUp: (email, password, fullName) =>
-      supabase.auth.signUp({ email, password, options: { data: { full_name: fullName } } }),
-    signUpSchool: (v) => supabase.auth.signUp({ email: v.email, password: v.password, options: { data: {
-      full_name: v.fullName, school_name: v.schoolName, school_address: v.address, school_phone: v.phone } } }),
+   signUp: (email, password, fullName) =>
+  supabase.auth.signUp({
+    email,
+    password,
+    options: {
+      emailRedirectTo: 'https://iamsoft001.github.io/soft-exams/',
+      data: { full_name: fullName }
+    }
+  }),
+
+signUpSchool: (v) =>
+  supabase.auth.signUp({
+    email: v.email,
+    password: v.password,
+    options: {
+      emailRedirectTo: 'https://iamsoft001.github.io/soft-exams/',
+      data: {
+        full_name: v.fullName,
+        school_name: v.schoolName,
+        school_address: v.address,
+        school_phone: v.phone
+      }
+    }
+  }),
     signOut: () => supabase.auth.signOut(),
     resetPassword: (email) =>
       supabase.auth.resetPasswordForEmail(email, { redirectTo: window.location.origin + '/login' })
