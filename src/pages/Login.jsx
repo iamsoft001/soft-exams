@@ -1,4 +1,3 @@
-
 import { useState } from 'react'
 import { Link, Navigate } from 'react-router-dom'
 import AuthLayout from './AuthLayout'
@@ -10,6 +9,7 @@ export default function Login() {
 
   const [email, setEmail] = useState('')
   const [password, setPassword] = useState('')
+  const [showPassword, setShowPassword] = useState(false)
   const [msg, setMsg] = useState(null)
   const [busy, setBusy] = useState(false)
 
@@ -82,14 +82,25 @@ export default function Login() {
 
         <div>
           <label className="label">Password</label>
-          <input
-            className="input"
-            type="password"
-            required
-            autoComplete="current-password"
-            value={password}
-            onChange={e => setPassword(e.target.value)}
-          />
+          <div className="relative">
+            <input
+              className="input pr-20"
+              type={showPassword ? 'text' : 'password'}
+              required
+              autoComplete="current-password"
+              value={password}
+              onChange={e => setPassword(e.target.value)}
+            />
+            <button
+              type="button"
+              onClick={() => setShowPassword(value => !value)}
+              aria-label={showPassword ? 'Hide password' : 'Show password'}
+              aria-pressed={showPassword}
+              className="absolute inset-y-0 right-3 text-sm font-medium text-royal hover:underline"
+            >
+              {showPassword ? 'Hide' : 'Show'}
+            </button>
+          </div>
         </div>
 
         {msg && (
