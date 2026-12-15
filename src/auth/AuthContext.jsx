@@ -94,7 +94,7 @@ signUpSchool: (v) =>
   }),
     signOut: () => supabase.auth.signOut(),
     resetPassword: (email) =>
-      supabase.auth.resetPasswordForEmail(email, { redirectTo: window.location.origin + '/login' })
+      supabase.auth.resetPasswordForEmail(email, { redirectTo: window.location.origin + '/soft-exams/login' })
   }
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>
 }
