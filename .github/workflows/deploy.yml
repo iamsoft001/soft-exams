@@ -19,7 +19,6 @@ concurrency:
 
 jobs:
   build-and-deploy:
-    if: ${{ hashFiles('soft-exams-pages.zip') != '' }}
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
