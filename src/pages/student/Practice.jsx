@@ -70,7 +70,7 @@ export default function Practice() {
             <select className="input" value={topic} onChange={e => setTopic(e.target.value)} disabled={pick.size !== 1}>
               <option value="">All topics</option>{topics.map(t => <option key={t.id} value={t.id}>{t.title}</option>)}</select></div>
           <div><label className="label">Past-question year</label><input className="input cursor-not-allowed bg-slate-100 text-slate-500" type="text" value="Coming soon" disabled readOnly aria-describedby="past-year-note" /><p id="past-year-note" className="mt-1 text-xs text-slate-500">Past-question years will be available when the question sets are ready.</p></div>
-          <div><label className="label">Number of questions</label><select className="input" value={count} onChange={e => setCount(Number(e.target.value))}><option value={20}>20 questions</option><option value={30}>30 questions</option><option value={50}>50 questions</option></select></div>
+          <div><label className="label">Number of questions</label><select className="input" value={count} onChange={e => setCount(Number(e.target.value))}><option value={20}>20 questions</option><option value={30}>30 questions</option><option value={50}>50 questions</option><option value={60}>60 questions</option><option value={80}>80 questions</option><option value={100}>100 questions</option></select></div>
         </div>
         <div className="flex flex-wrap gap-2">
           <button className="btn-primary" disabled={busy || pick.size === 0} onClick={() => create('practice')}>Start practice</button>
