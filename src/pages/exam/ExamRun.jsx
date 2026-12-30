@@ -104,6 +104,13 @@ const calcPercent = () => {
     persist(); setSave(Object.keys(queue.current).length ? 'saving' : 'saved'); return true
   }, [attemptId, toResult])
 
+  const goDashboard = async () => {
+    // Try to sync any pending answers before leaving; unsynced answers remain
+    // safely queued in local storage and can sync when the student returns.
+    await flush()
+    nav('/dashboard')
+  }
+
   const schedule = (ms) => { clearTimeout(timer.current); timer.current = setTimeout(flush, ms) }
   const update = (q, patch, ms = 400) => {
     const next = { label: null, text: '', flag: false, ...ans[q.id], ...patch }
@@ -214,7 +221,8 @@ const submit = useCallback(async () => {
       <header className="sticky top-0 z-10 bg-navy text-white">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2.5">
           <div className="truncate text-sm font-semibold">{info.title}</div>
-          <div className="flex items-center gap-3 text-sm">
+          <div className="flex items-center gap-2 text-sm">
+            <button type="button" onClick={goDashboard} className="rounded-lg border border-white/30 px-3 py-2 text-xs font-semibold hover:bg-white/10 sm:text-sm">Dashboard</button>
             <span className={`hidden rounded px-2 py-0.5 text-xs sm:inline ${save === 'offline' ? 'bg-red-600' : 'bg-white/15'}`}>{save === 'offline' ? 'Offline: answers kept on this device' : save === 'saving' ? 'Saving…' : 'Saved'}</span>
             <div className="relative flex items-center gap-2">
   {isJamb && (
