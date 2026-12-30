@@ -72,12 +72,20 @@ begin
   if exists (
     select 1
     from jsonb_each(coalesce(p_topic_filters, '{}'::jsonb)) f
+    where jsonb_typeof(f.value) <> 'array'
+       or not (f.key::uuid = any(p_subjects))
+  ) then
+    raise exception 'Invalid topic selection';
+  end if;
+
+  if exists (
+    select 1
+    from jsonb_each(coalesce(p_topic_filters, '{}'::jsonb)) f
     cross join lateral jsonb_array_elements_text(f.value) v(topic_id)
     left join syllabus_topics t
       on t.id = v.topic_id::uuid
      and t.subject_id = f.key::uuid
-    where jsonb_typeof(f.value) <> 'array'
-       or t.id is null
+    where t.id is null
   ) then
     raise exception 'One or more selected topics do not belong to their subjects';
   end if;
