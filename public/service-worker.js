@@ -1,4 +1,4 @@
-const CACHE_NAME = 'soft-exams-shell-v1';
+const CACHE_NAME = 'soft-exams-shell-v2';
 const BASE_PATH = '/soft-exams/';
 const APP_SHELL = [
   BASE_PATH,
