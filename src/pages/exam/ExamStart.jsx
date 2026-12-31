@@ -67,6 +67,8 @@ export default function ExamStart() {
   const finished = brief &&
     ['submitted', 'marked'].includes(brief.attempt_status)
 
+  const isMock = brief?.kind === 'mock'
+
   const resuming = brief &&
     brief.attempt_status === 'in_progress'
 
@@ -143,7 +145,7 @@ export default function ExamStart() {
               </div>
             )}
 
-            {finished ? (
+            {finished && !isMock ? (
               <button
                 className="btn-primary mt-5 w-full"
                 onClick={() => nav(`/exam/result/${brief.attempt_id}`)}
@@ -152,6 +154,15 @@ export default function ExamStart() {
               </button>
             ) : (
               <>
+                {finished && isMock && (
+                  <button
+                    className="btn-ghost mt-4 w-full"
+                    onClick={() => nav(`/exam/result/${brief.attempt_id}`)}
+                  >
+                    View previous Mock result
+                  </button>
+                )}
+
                 {!resuming && (
                   <label className="mt-4 flex items-start gap-2 text-sm">
                     <input
@@ -173,7 +184,9 @@ export default function ExamStart() {
                     ? 'Resume examination'
                     : busy
                       ? 'Starting…'
-                      : 'Start examination'}
+                      : finished && isMock
+                        ? 'Start a fresh Mock'
+                        : 'Start examination'}
                 </button>
               </>
             )}
