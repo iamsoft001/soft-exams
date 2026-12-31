@@ -132,6 +132,15 @@ export default function ExamStart() {
               <li>
                 Leaving the tab or going offline is recorded and may be seen by your school.
               </li>
+              {brief.kind === 'mock' ? (
+                <li>
+                  Leaving this Mock using Dashboard or browser Back submits it immediately. A submitted Mock cannot be resumed; starting again creates a fresh attempt.
+                </li>
+              ) : brief.kind === 'practice' ? (
+                <li>
+                  You can leave Practice and return later to continue from where you stopped.
+                </li>
+              ) : null}
               {brief.body === 'JAMB' && (
                 <li>
                   Practice scores are simulated and are not official JAMB results.
