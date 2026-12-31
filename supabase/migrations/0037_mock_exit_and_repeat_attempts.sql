@@ -226,17 +226,23 @@ begin
     raise exception 'Only students can exit their examination attempts';
   end if;
 
-  select ea.*, e.kind
-  into a, v_kind
+  select e.kind
+  into v_kind
   from public.examination_attempts ea
   join public.examinations e on e.id = ea.examination_id
   where ea.id = p_attempt
-    and ea.user_id = auth.uid()
-  for update of ea;
+    and ea.user_id = auth.uid();
 
   if not found then
     raise exception 'Attempt not found';
   end if;
+
+  select *
+  into a
+  from public.examination_attempts
+  where id = p_attempt
+    and user_id = auth.uid()
+  for update;
 
   if v_kind <> 'mock' then
     return false;
