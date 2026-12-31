@@ -119,7 +119,6 @@ begin
 
   if found and now() > a.deadline + interval '10 seconds' then
     perform public._finalise_attempt(a.id);
-    a := null;
   end if;
 
   -- Reuse an active attempt (this preserves Practice resumption).
