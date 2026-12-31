@@ -232,11 +232,26 @@ const submit = useCallback(async () => {
     const off = () => { setSave('offline'); log('offline') }
     const vis = () => log(document.hidden ? 'tab_hidden' : 'tab_visible')
     const leave = (e) => { if (!submitted.current) { e.preventDefault(); e.returnValue = '' } }
+    const back = () => {
+      if (mode === 'mock' && !submitted.current) {
+        // Keep the active Mock route in place until its exit submission finishes.
+        window.history.pushState({ softExamMockGuard: true }, '', window.location.href)
+        goDashboard()
+      }
+    }
+    if (mode === 'mock') {
+      window.history.pushState({ softExamMockGuard: true }, '', window.location.href)
+      window.addEventListener('popstate', back)
+    }
     window.addEventListener('online', on); window.addEventListener('offline', off)
     document.addEventListener('visibilitychange', vis); window.addEventListener('beforeunload', leave)
     const iv = setInterval(flush, 15000)
-    return () => { window.removeEventListener('online', on); window.removeEventListener('offline', off); document.removeEventListener('visibilitychange', vis); window.removeEventListener('beforeunload', leave); clearInterval(iv) }
-  }, [info, attemptId, flush])
+    return () => {
+      window.removeEventListener('online', on); window.removeEventListener('offline', off)
+      document.removeEventListener('visibilitychange', vis); window.removeEventListener('beforeunload', leave)
+      window.removeEventListener('popstate', back); clearInterval(iv)
+    }
+  }, [info, attemptId, flush, mode])
 
   if (err && !info) return <div className="p-10 text-center text-red-600">{err}</div>
   if (!info) return <div className="p-10 text-center text-slate-500">Loading examination…</div>
