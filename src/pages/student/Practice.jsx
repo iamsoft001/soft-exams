@@ -39,7 +39,7 @@ export default function Practice() {
       .from('syllabus_topics')
       .select('id, subject_id, title')
       .in('subject_id', selectedIds)
-      .is('parent_id', null)
+      .eq('node_type', 'topic')
       .order('title')
       .then(({ data, error }) => {
         if (error) {
