@@ -181,7 +181,7 @@ language plpgsql
 stable
 security definer
 set search_path = public
-as $
+as $exam_brief$
 declare
   e public.examinations;
 begin
@@ -249,7 +249,7 @@ begin
     )
   );
 end;
-$;
+$exam_brief$;
 
 -- The client uses this to decide whether leaving should close the attempt.
 create or replace function public.get_attempt_mode(p_attempt uuid)
