@@ -5,6 +5,26 @@ import { useAuth } from '../../auth/AuthContext'
 import { supabase } from '../../lib/supabase'
 import { LineChart } from '../../components/Charts'
 
+
+function displayExamTitle(exam) {
+  const title = exam.title || ''
+  const generated = /^(Practice|Mock)\\s+/.test(title)
+  if (!generated || !exam.created_at) return title
+
+  const baseTitle = title.replace(/\\s+\\d{2}\\s+[A-Za-z]{3}\\s+\\d{2}:\\d{2}$/, '')
+  const date = new Date(exam.created_at)
+  if (Number.isNaN(date.getTime())) return title
+
+  const localDate = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Africa/Lagos', day: '2-digit', month: 'short'
+  }).format(date)
+  const localTime = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Africa/Lagos', hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
+  }).format(date)
+
+  return `${baseTitle} ${localDate} ${localTime}`
+}
+
 const Stat = ({ label, value }) => (
   <div className="card !p-4">
     <div className="text-xs uppercase tracking-wide text-slate-500">{label}</div>
@@ -105,7 +125,7 @@ export default function Dashboard() {
           <ul className="mt-3 divide-y">
             {exams.map(x => (
               <li key={x.id} className="flex flex-col gap-2 py-3 sm:flex-row sm:items-center sm:justify-between">
-                <div><div className="text-sm font-medium">{x.body}: {x.title}</div>
+                <div><div className="text-sm font-medium">{x.body}: {displayExamTitle(x)}</div>
                   <div className="text-xs text-slate-500">{x.qcount} questions · {x.duration_minutes} min{x.starts_at ? ` · opens ${new Date(x.starts_at).toLocaleString()}` : ''}</div></div>
                 {['submitted', 'marked'].includes(x.attempt_status)
                   ? <Link to={`/exam/result/${x.attempt_id}`} className="btn-ghost">View result</Link>
