@@ -87,6 +87,7 @@ const calcPercent = () => {
   const queue = useRef({})
   const timer = useRef(null)
   const submitted = useRef(false)
+  const leavingRef = useRef(false)
 
   const persist = () => { try { localStorage.setItem(storeKey, JSON.stringify(queue.current)) } catch { /* storage may be full or blocked */ } }
   const toResult = useCallback(() => { try { localStorage.removeItem(storeKey) } catch { /* ignore */ } nav(`/exam/result/${attemptId}`, { replace: true }) }, [attemptId, nav, storeKey])
@@ -107,7 +108,8 @@ const calcPercent = () => {
   }, [attemptId, toResult])
 
   const goDashboard = async () => {
-    if (leaving) return
+    if (leavingRef.current) return
+    leavingRef.current = true
     setLeaving(true)
 
     // Practice remains resumable, including when the student is temporarily offline.
@@ -116,6 +118,7 @@ const calcPercent = () => {
     if (mode === 'mock') {
       // A Mock exit is final. Do not close it until queued answers are synced.
       if (!synced) {
+        leavingRef.current = false
         setLeaving(false)
         setErr('Your answers are not fully synced. Reconnect to the internet and try leaving the Mock again.')
         return
@@ -128,6 +131,7 @@ const calcPercent = () => {
 
       if (error) {
         submitted.current = false
+        leavingRef.current = false
         setLeaving(false)
         setErr(`Could not submit this Mock: ${error.message}`)
         return
