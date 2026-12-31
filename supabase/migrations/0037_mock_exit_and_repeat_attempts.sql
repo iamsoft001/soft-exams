@@ -174,6 +174,83 @@ begin
 end;
 $$;
 
+-- With multiple historical attempts, exam_brief must expose the newest one.
+create or replace function public.exam_brief(p_exam uuid)
+returns jsonb
+language plpgsql
+stable
+security definer
+set search_path = public
+as $
+declare
+  e public.examinations;
+begin
+  if auth.uid() is null then
+    raise exception 'Not signed in';
+  end if;
+
+  if public.auth_role() is distinct from 'student'::public.app_role then
+    raise exception 'Not allowed';
+  end if;
+
+  select *
+  into e
+  from public.examinations
+  where id = p_exam
+    and (
+      owner_id = auth.uid()
+      or (
+        owner_id is null
+        and (organisation_id is null or organisation_id = public.auth_org())
+        and (
+          class_id is null
+          or exists (
+            select 1
+            from public.class_members m
+            where m.class_id = public.examinations.class_id
+              and m.user_id = auth.uid()
+          )
+        )
+      )
+    );
+
+  if not found then
+    raise exception 'Examination not found';
+  end if;
+
+  return jsonb_build_object(
+    'id', e.id,
+    'title', e.title,
+    'body', e.body,
+    'duration_minutes', e.duration_minutes,
+    'starts_at', e.starts_at,
+    'ends_at', e.ends_at,
+    'kind', e.kind,
+    'qcount', (
+      select count(*)
+      from public.examination_questions
+      where examination_id = e.id
+    ),
+    'attempt_id', (
+      select a.id
+      from public.examination_attempts a
+      where a.examination_id = e.id
+        and a.user_id = auth.uid()
+      order by a.started_at desc
+      limit 1
+    ),
+    'attempt_status', (
+      select a.status
+      from public.examination_attempts a
+      where a.examination_id = e.id
+        and a.user_id = auth.uid()
+      order by a.started_at desc
+      limit 1
+    )
+  );
+end;
+$;
+
 -- The client uses this to decide whether leaving should close the attempt.
 create or replace function public.get_attempt_mode(p_attempt uuid)
 returns text
