@@ -10,6 +10,8 @@ export default function ExamRun() {
   const nav = useNavigate()
   const storeKey = `softexams:${attemptId}`
   const [info, setInfo] = useState(null)
+  const [mode, setMode] = useState('')
+  const [leaving, setLeaving] = useState(false)
   const [qs, setQs] = useState([])
   const [ans, setAns] = useState({})              // qid -> { label, text, flag }
   const [idx, setIdx] = useState(0)
@@ -105,10 +107,36 @@ const calcPercent = () => {
   }, [attemptId, toResult])
 
   const goDashboard = async () => {
-    // Try to sync any pending answers before leaving; unsynced answers remain
-    // safely queued in local storage and can sync when the student returns.
-    await flush()
-    nav('/dashboard')
+    if (leaving) return
+    setLeaving(true)
+
+    // Practice remains resumable, including when the student is temporarily offline.
+    const synced = await flush()
+
+    if (mode === 'mock') {
+      // A Mock exit is final. Do not close it until queued answers are synced.
+      if (!synced) {
+        setLeaving(false)
+        setErr('Your answers are not fully synced. Reconnect to the internet and try leaving the Mock again.')
+        return
+      }
+
+      submitted.current = true
+      const { error } = await supabase.rpc('exit_mock_attempt', {
+        p_attempt: attemptId
+      })
+
+      if (error) {
+        submitted.current = false
+        setLeaving(false)
+        setErr(`Could not submit this Mock: ${error.message}`)
+        return
+      }
+
+      try { localStorage.removeItem(storeKey) } catch { /* ignore */ }
+    }
+
+    nav('/dashboard', { replace: true })
   }
 
   const schedule = (ms) => { clearTimeout(timer.current); timer.current = setTimeout(flush, ms) }
@@ -165,9 +193,13 @@ const submit = useCallback(async () => {
   // load
   useEffect(() => {
     (async () => {
-      const { data, error } = await supabase.rpc('get_attempt_questions', { p_attempt: attemptId })
-      if (error) return setErr('Could not load this examination.')
+      const [{ data, error }, { data: attemptMode, error: modeError }] = await Promise.all([
+        supabase.rpc('get_attempt_questions', { p_attempt: attemptId }),
+        supabase.rpc('get_attempt_mode', { p_attempt: attemptId })
+      ])
+      if (error || modeError) return setErr('Could not load this examination.')
       if (data.status !== 'in_progress') return toResult()
+      setMode(attemptMode)
       offset.current = new Date(data.server_now).getTime() - Date.now()
       deadline.current = new Date(data.deadline).getTime()
       const base = {}
@@ -222,7 +254,7 @@ const submit = useCallback(async () => {
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-2.5">
           <div className="truncate text-sm font-semibold">{info.title}</div>
           <div className="flex items-center gap-2 text-sm">
-            <button type="button" onClick={goDashboard} className="rounded-lg border border-white/30 px-3 py-2 text-xs font-semibold hover:bg-white/10 sm:text-sm">Dashboard</button>
+            <button type="button" onClick={goDashboard} disabled={leaving || submitting} className="rounded-lg border border-white/30 px-3 py-2 text-xs font-semibold hover:bg-white/10 disabled:opacity-50 sm:text-sm">{leaving ? (mode === 'mock' ? 'Submitting Mock…' : 'Leaving…') : 'Dashboard'}</button>
             <span className={`hidden rounded px-2 py-0.5 text-xs sm:inline ${save === 'offline' ? 'bg-red-600' : 'bg-white/15'}`}>{save === 'offline' ? 'Offline: answers kept on this device' : save === 'saving' ? 'Saving…' : 'Saved'}</span>
             <div className="relative flex items-center gap-2">
   {isJamb && (
@@ -294,6 +326,7 @@ const submit = useCallback(async () => {
         </div>
       </header>
 
+      {err && <div className="mx-auto mt-3 max-w-6xl rounded-lg bg-red-50 px-4 py-3 text-sm text-red-700">{err}</div>}
       <div className="mx-auto grid max-w-6xl gap-4 px-4 py-4 lg:grid-cols-[1fr_280px]">
         <main className="card">
           <div className="mb-3 flex items-center justify-between text-sm text-slate-500">
