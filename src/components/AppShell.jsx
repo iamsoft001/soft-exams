@@ -18,7 +18,7 @@ const schoolNav = [
   ['/school/teachers', 'Teachers'], ['/school/exams', 'Examinations'], ['/school/questions', 'Questions'], ['/school/marking', 'Marking'], ['/school/reports', 'Reports']
 ]
 
-const adminNav = [['/admin', 'Home', true], ['/admin/users', 'Users'], ['/admin/schools', 'Schools'], ['/admin/exams', 'Exams'], ['/admin/jamb', 'JAMB courses'], ['/admin/syllabus', 'Syllabus'], ['/admin/questions', 'Questions'], ['/admin/marking', 'Marking'], ['/admin/reports', 'Reports'], ['/admin/analytics', 'Analytics'], ['/admin/audit', 'Audit'], ['/admin/health', 'Health']]
+const adminNav = [['/admin', 'Home', true], ['/admin/email-campaign', 'Email campaign'], ['/admin/users', 'Users'], ['/admin/schools', 'Schools'], ['/admin/exams', 'Exams'], ['/admin/jamb', 'JAMB courses'], ['/admin/syllabus', 'Syllabus'], ['/admin/questions', 'Questions'], ['/admin/marking', 'Marking'], ['/admin/reports', 'Reports'], ['/admin/analytics', 'Analytics'], ['/admin/audit', 'Audit'], ['/admin/health', 'Health']]
 const teacherNav = [['/teacher', 'Overview', true], ['/teacher/exams', 'Exams'], ['/teacher/questions', 'Questions'], ['/teacher/marking', 'Marking'], ['/teacher/reports', 'Reports']]
 
 export default function AppShell({ title, children }) {
