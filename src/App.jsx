@@ -7,6 +7,7 @@ import Register from './pages/Register'
 const RoleHome = lazy(() => import('./pages/RoleHome'))
 const Dashboard = lazy(() => import('./pages/student/Dashboard'))
 const EmailTest = lazy(() => import('./pages/student/EmailTest'))
+const EmailCampaign = lazy(() => import('./pages/admin/EmailCampaign'))
 const Subjects = lazy(() => import('./pages/student/Subjects'))
 const History = lazy(() => import('./pages/student/History'))
 const Profile = lazy(() => import('./pages/Profile'))
@@ -75,6 +76,7 @@ export default function App() {
       <Route path="/school/exams" element={<ProtectedRoute roles={['school_admin']}><Exams /></ProtectedRoute>} />
       <Route path="/teacher" element={guard(['teacher'], 'teacher')} />
       <Route path="/admin" element={<ProtectedRoute roles={['super_admin']}><AdminHome /></ProtectedRoute>} />
+      <Route path="/admin/email-campaign" element={<ProtectedRoute roles={['super_admin']}><EmailCampaign /></ProtectedRoute>} />
       <Route path="/admin/syllabus" element={<ProtectedRoute roles={['super_admin']}><SyllabusAdmin /></ProtectedRoute>} />
       <Route path="/admin/jamb" element={<ProtectedRoute roles={['super_admin']}><JambAdmin /></ProtectedRoute>} />
       <Route path="/admin/questions" element={<ProtectedRoute roles={['super_admin']}><QuestionBank /></ProtectedRoute>} />
