@@ -6,6 +6,7 @@ import Login from './pages/Login'
 import Register from './pages/Register'
 const RoleHome = lazy(() => import('./pages/RoleHome'))
 const Dashboard = lazy(() => import('./pages/student/Dashboard'))
+const EmailTest = lazy(() => import('./pages/student/EmailTest'))
 const Subjects = lazy(() => import('./pages/student/Subjects'))
 const History = lazy(() => import('./pages/student/History'))
 const Profile = lazy(() => import('./pages/Profile'))
@@ -58,6 +59,7 @@ export default function App() {
   </ProtectedRoute>
 } />
       <Route path="/dashboard" element={<ProtectedRoute roles={['student']}><Dashboard /></ProtectedRoute>} />
+      <Route path="/dashboard/email-test" element={<ProtectedRoute roles={['student']}><EmailTest /></ProtectedRoute>} />
       <Route path="/dashboard/subjects" element={<ProtectedRoute roles={['student']}><Subjects /></ProtectedRoute>} />
       <Route path="/dashboard/jamb" element={<ProtectedRoute roles={['student']}><JambCourse /></ProtectedRoute>} />
       <Route path="/dashboard/jamb-institutions" element={<ProtectedRoute roles={['student']}><JambInstitutions /></ProtectedRoute>} />
